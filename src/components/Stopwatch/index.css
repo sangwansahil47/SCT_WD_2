@@ -1,0 +1,106 @@
+.outer-cont {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-lg-bg.png');
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-left: 100px;
+  padding-top: 60px;
+}
+h1 {
+  font-size: 60px;
+  font-weight: bolder;
+  padding: 10px;
+  margin-top: 20px;
+  text-align: center;
+}
+.inner-cont {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.mx {
+  max-height: 300px;
+  min-height: 300px;
+  height: 300px;
+}
+.stopwatch {
+  height: 50px;
+  width: 50px;
+}
+.timer {
+  font-size: 30px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+.timer-cont {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+h2 {
+  font-size: 40px;
+  font-weight: bolder;
+  text-align: center;
+}
+.btn-cont {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+.btn {
+  color: #ffffff;
+  font-size: 25px;
+  height: 50px;
+  width: 100px;
+  border-radius: 5px;
+  border-width: 0px;
+  margin-left: 5px;
+}
+.btn1 {
+  background-color: #1db05f;
+}
+.btn2 {
+  background-color: #ef0d36;
+}
+.btn3 {
+  background-color: #eaa800;
+}
+.btn4 {
+  background-color: #333333;
+}
+
+.stopwatch-cont {
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  padding: 10px;
+  min-height: 50%;
+  min-width: 70%;
+}
+.lap-cont {
+  font-size: 20px;
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.lap-text {
+  margin-left: 15px;
+  font-weight: 600;
+}
+.lap-outer-cont {
+  margin-left: 40px;
+}
+.lap-context-cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-height: 400px;
+  overflow-y: auto;
+  font-weight: 400;
+  padding: 10px;
+}
